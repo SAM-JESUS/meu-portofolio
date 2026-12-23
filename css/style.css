@@ -1,0 +1,23 @@
+@import './global.css';
+@import './header.css';
+@import './introducao.css';
+@import './sobre.css';
+@import './projeto.css';
+@import './contato.css';
+@import './ditalwave.css';
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: auto;
+    min-height: 0;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.rodape {
+    margin-bottom: 0 !important;
+    padding-bottom: 25px;
+}

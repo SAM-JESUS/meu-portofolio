@@ -1,0 +1,129 @@
+.sobre{
+    max-width: 1400px;
+    padding: 10px 20px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 40px;
+    margin-bottom: 5px;
+}
+
+.sobre-texto{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    color: #f5f7ff;
+}
+.sobre-texto h3 {
+  font-family: 'Encode Sans Expanded', sans-serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  background: linear-gradient(198deg, #ffffff 30%, #cbd5e1 85%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.sobre-texto h3 {
+  display: inline-block;
+  padding-right: 6px; /* Evita corte na última letra ("s") */
+  background: linear-gradient(180deg, #388bff 0%, #0055ff 60%, #0040cc 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 18px rgba(0, 102, 255, 0.45));
+}
+.sobre-texto p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.formacao, .experiencia{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.formacao-container,
+.experiencia-container {
+  position: relative; /* Obrigatório para prender o ::after dentro do card */
+  overflow: hidden;
+  background-color: #0f0f0f;
+  padding: 10px 40px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid #1e222b;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Cria a barra azul oculta à esquerda */
+.formacao-container::after,
+.experiencia-container::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, #388bff, #0055ff);
+  box-shadow: 0 0 15px rgba(0, 102, 255, 0.8);
+  transform: scaleY(0); /* Começa invisível (altura 0) */
+  transition: transform 0.3s ease;
+}
+
+/* Ativa o card e a barra ::after ao passar o mouse */
+.formacao-container:hover,
+.experiencia-container:hover {
+  transform: translateY(-4px);
+  border-color: #0055ff;
+  box-shadow: 0 8px 24px rgba(0, 102, 255, 0.25);
+}
+
+.formacao-container:hover::after,
+.experiencia-container:hover::after {
+  transform: scaleY(1); /* Faz a barra crescer e aparecer */
+}
+
+.habilidades{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.habilidades ul{
+  display: inline-flex;
+  flex-wrap: wrap;  
+  gap: 10px;
+}
+
+.habilidades li{
+    background-color: #0f0f0f;
+    padding: 6px 10px;
+    border-radius: 0.2rem;
+    border: 1px solid #1e222b;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.habilidades li:hover{
+    border-color: #388bff;
+    box-shadow: 0 0 12px rgba(0, 102, 255, 0.65), inset 0 0 6px rgba(56, 139, 255, 0.25);
+}
+
+@media (max-width: 1000px) {
+  .sobre{
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .sobre img {
+  position: relative;
+  top: 40px; /* Distância do topo da tela enquanto rola */
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}  
+}
