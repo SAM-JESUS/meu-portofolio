@@ -84,7 +84,7 @@
 .introducao p {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 1.05rem;
-  line-height: 1.5;
+  line-height: 1.8rem;
   color: #f5f7ff;
   text-align: left;
 }
@@ -186,6 +186,7 @@
   .introducao p {
     font-size: 0.85rem;
     line-height: 1.5rem;
+    text-align: center;
   }
 
   .introducao .botton .introducao img{

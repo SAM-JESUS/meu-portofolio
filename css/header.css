@@ -170,19 +170,10 @@ border-bottom: none;
     }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
     .header{
         flex-direction: column;
         gap: 20px;
         padding: 20px;
-    }
-}
-
-@keyframes neonMove{
-    from{
-        left: -30%;
-    }
-    to{
-        left: 100%;
     }
 }
